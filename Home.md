@@ -5,4 +5,5 @@ Please update and add to this wiki
 https://github.com/Openmedianetwork/openweb/wiki/Funding
 
 http://activism.openworlds.info
+
 http://campaign.openworlds.info
