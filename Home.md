@@ -1,1 +1,3 @@
-Activist and NGO installs of a #4opens twitter project (Mastodon) to help people move off the #dotcon world.
+Activist and NGO installs of a #4opens Mastodon micro blogging project to help/give an option for people move off the #dotcon world.
+
+Please update and add to this wiki
