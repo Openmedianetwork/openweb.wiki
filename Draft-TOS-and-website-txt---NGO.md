@@ -2,19 +2,19 @@ NGO - TOC - Open Media Network
 
 This project is founded on #4open and moderated by  <ethical statement ?????>
 
-    The following types of content will be removed from the public timeline:
-        a. “Excessive” corporte advertising
-        b. Uncurated corporate news bots posting
+The following types of content will be removed from the public timeline:
+    a. “Excessive” corporate advertising
+    b. Uncurated corporate news bots posting
 
-    The following types of content will be removed from the public timeline, and may result in account suspension and revocation of access to the service:
-        a. Racism or advocation of racism
-        b. Sexism or advocation of sexism
-        c. Xenophobic and/or violent nationalism
-        d. Posting untagged pornography and sexually explicit content that does not conform with the character and ethos of the organization
-        e. Posting untagged mission related gore and extremely graphic violence
+The following types of content will be removed from the public timeline, and may result in account suspension and revocation of access to the service:
+    a. Racism or advocation of racism
+    b. Sexism or advocation of sexism
+    c. Xenophobic and/or violent nationalism
+    d. Posting untagged pornography and sexually explicit content that does not conform with the character and ethos of the organization
+    e. Posting untagged mission related gore and extremely graphic violence
 
-    The following types of content are explicitly disallowed and will result in revocation of access to the service:
-        a. Sexual depictions of children
+The following types of content are explicitly disallowed and will result in revocation of access to the service:
+    a. Sexual depictions of children
 
     Any conduct intended to stalk or harass other users, or to impede other users from utilizing the service, or to degrade the performance of the service, or to harass other users, or to incite other users to perform any of the aforementioned actions, is also disallowed, and subject to punishment up to and including revocation of access to the service.
 
