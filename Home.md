@@ -14,4 +14,5 @@ http://activism.openworlds.info
 
 http://campaign.openworlds.info
 
-https://github.com/Openmedianetwork/openweb/wiki/Draft-TOS-and-website-txt
+https://github.com/Openmedianetwork/openweb/wiki/Draft-TOS-and-website-txt-NGO
+https://github.com/Openmedianetwork/openweb/wiki/Draft-TOS-and-website-txt-Activist
