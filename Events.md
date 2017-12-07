@@ -10,6 +10,14 @@ Would need a few more london based people to network it. I can book the room at 
 
 - [ ] Find more people
 - [ ] Outreach - Need some good punning text playing on the mastodon (elephant) metaphor. Water hole, mud bath Something better :)
+- [ ] Event signup page?
+- [ ] Food
+- [ ] Drinks
+- [ ] Content
+- [ ] Code of Conduct
+- [ ] Social reach
+- [ ] Hashtag
+- [ ] Live stream / archive
 
 ### Done
 
