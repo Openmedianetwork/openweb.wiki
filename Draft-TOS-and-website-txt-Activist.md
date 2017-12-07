@@ -3,6 +3,7 @@ Activist - TOC - Open Media Network
 This project is founded on the #4opens and motivated by the #PGA (peoples global action) hallmarks
 
 The following types of content will be removed from the public timeline:
+
     a. “Excessive” corporate advertising
     b. Uncurated corporate news bots posting
     c. Untagged pornography and sexually explicit content
