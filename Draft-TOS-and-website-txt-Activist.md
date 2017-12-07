@@ -23,6 +23,7 @@ These provisions notwithstanding, the administration of the service reserves the
 [The following still requires a little work]
 
 Privacy Policy
+
     1. We are currently working on a specific Privacy Policy. It is based upon the policy found at https://www.eff.org/policy.
 
     2. We shall never voluntarily share your information with a third party for their own use, and will fight to the degree that we are able any legal or government action that attempts to obtain such data. We will keep a public list (click to view) of any third party service providers that we use to further our stated purposes. Supporters will be given 14 days notice before any changes to this list.
