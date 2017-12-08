@@ -2,6 +2,8 @@
 
 The is a #rebooting of the open web going on, its health and growing. One of the most exciting parts of this is Mastodon a #4opens federated social network that has rapidly grown to over a million users over the last year.
 
+it will be at London Hackspace January 18th come along/jump on the wiki and make it interesting 
+
 Is it time for a mastodon gathering in London? A video I made at during the mainstreaming of twitter. What is twitter? views from the resent Twinterval in London UK
 
 https://www.youtube.com/watch?v=gb2lfY8-iRY
