@@ -1,4 +1,4 @@
-# Mastodon Meetup - January 2018
+# Mastodon Meetup - 18th January 2018
 
 The is a #rebooting of the open web going on, its health and growing. One of the most exciting parts of this is Mastodon a #4opens federated social network that has rapidly grown to over a million users over the last year.
 
