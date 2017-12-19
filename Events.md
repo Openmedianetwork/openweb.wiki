@@ -1,6 +1,6 @@
 # Mastodon Meetup - 18th January 2018
 
-[meetup](https://www.eventbrite.co.uk/e/mastodon-meetup-at-london-hackspace-tickets-41427762553)
+[Free tickets link](https://www.eventbrite.co.uk/e/mastodon-meetup-at-london-hackspace-tickets-41427762553)
 
 if you have an instance please come along and do a short presentation:
 https://campaign.openworlds.info
