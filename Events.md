@@ -1,5 +1,10 @@
 # Mastodon Meetup - 18th January 2018
 
+[meetup](https://www.eventbrite.co.uk/e/mastodon-meetup-at-london-hackspace-tickets-41427762553)
+
+if you have an instance please come along and do a short presentation:
+https://campaign.openworlds.info
+
 The is a #rebooting of the open web going on, its health and growing. One of the most exciting parts of this is Mastodon a #4opens federated social network that has rapidly grown to over a million users over the last year.
 
 it will be at London Hackspace January 18th come along/jump on the wiki and make it interesting 
