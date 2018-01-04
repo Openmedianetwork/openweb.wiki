@@ -12,6 +12,8 @@ Please update and add to this wiki
 
 **Open Process **
 
+[Critque of rollout](https://github.com/Openmedianetwork/openweb/wiki/An-edited-and-anonymous-transcript-of-some-chats-about-%23rebooting-the-%23openweb-and-%23mastodon)
+
 https://github.com/Openmedianetwork/openweb/projects
 
 https://github.com/Openmedianetwork/openweb/wiki/Funding
