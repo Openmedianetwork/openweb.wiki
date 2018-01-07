@@ -8,6 +8,6 @@ Experts/individuals have small minds and little/narrow incite into wider social 
 
 * Archive.org is a out of date fragile (#geekproblem) expert system for holding/keeping “mobish” data into the open future. Its the right project done in the wrong way but fine as a handle for the iron cauldron that contains the OMN data soup we need to build.
 
-* OMN is a non expert system to empower a diversity of expert/ish that bubbles out of mobs. Its a diversity of ladle in the never ending data soup cooked in a big iron cauldron. It Jesus and the fishes and wine, the “religious” power of #4opens.
+* OMN is a non expert system to empower a diversity of expert/ish that bubbles out of mobs. Its a diversity of ladle in the never ending data soup cooked in a big iron cauldron. It's Jesus and the fishes and wine, the “religious” power of #4opens.
 
 #KISS and #4opens
