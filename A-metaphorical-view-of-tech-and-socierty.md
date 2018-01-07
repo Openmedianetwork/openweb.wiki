@@ -1,4 +1,4 @@
-A metaphorical view of tech and sociality. 
+A metaphorical view of tech and society 
 
 Mobs do not have minds, but they do have lots of tasty cultural bits bubbling and stirring that make a good humane soup we feed and grow on. 
 
