@@ -13,4 +13,5 @@ Putting the user first. You’re a person, not a product. There is no monopoly b
 We aim to help activism/campaigning groups to make this step now.
 
 https://campaign.openworlds.info
+
 https://activism.openworlds.info
