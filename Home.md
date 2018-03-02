@@ -1,4 +1,4 @@
-
+![](https://pbs.twimg.com/media/DXRfuNtX0AAAUZw.jpg:large)
 ----------------------------------------------
 Activist and NGO installs of a #4opens Mastodon micro blogging project to help/give an option for people move off the #dotcon world.
 
