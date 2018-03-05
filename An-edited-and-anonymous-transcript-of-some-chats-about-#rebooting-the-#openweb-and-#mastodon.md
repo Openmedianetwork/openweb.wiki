@@ -271,7 +271,8 @@ H. because its for coops, a fine thing but not everyone wants to be forced into 
 
 H. what do you think?
 
-A discussern on mastodon
+### A discussern on mastodon
+
 Q. I am still looking for someone to explain me how technical openness translates on political freedom and equity. Or is it an "apolitical" project?
 
 A. The are lots of different views on this subject, we could try this one: We are tool using creachers and it is our tools that shape our society that then shapes us that then shapes our tools that shape our society that shape us and round we go. Digital tech is not natural it all comes with a world view (ideology). The are many articles on this subject online. From closed to open is a step.
