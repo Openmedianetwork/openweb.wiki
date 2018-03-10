@@ -15,3 +15,15 @@ Be wary of #closedweb tools to get security or privacy.
 The #dotcons are never secure/ privacy respecting. The root problem is their legal standing vs the state and Surveillance/ad based business models that sustain them.
 
 The #encyprionists offer security but the devices they run there "secure" networks on top are themselves inherently insecure. At root obfuscation with no real security or privacy. It becomes dangerous to push as otherwise for the majority of people who use such services. 
+
+update:
+
+The advantage of signal is UI like mastodon its a good tool for step outreach to #openweb
+
+Am arguing here about the power of #open vs the power of #closed
+
+if #closed is broken then we don't really have a choice.
+
+Am not against the #encryptionists but for the last 10 years the balance has been out. The future is 90% open and 10% closed not the other way round.
+
+We need to address the #geekproblem and highlight the need for re-balance.
