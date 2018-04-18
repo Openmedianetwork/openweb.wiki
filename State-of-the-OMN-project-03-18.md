@@ -2,7 +2,7 @@ We currently have 7 people working on the OMN project.
 
 * Openweb search https://openworlds.info/ is the latest project, this will be built out to allow all the radical media from the OMN to be given an equal voice to the more traditional closed media.
 
-* A safe space for Campaigning and NGO groups to access their members via #openweb projects. Founded on #4opens and moderated by an ethical code of conduct. https://campaign.openworlds.info/about/more we are currently building a ethical (BOT) server to post all the radical media groups into this instance so that they get out of the box distribution to the more than 1 million users.
+* A safe space for Campaigning and NGO groups to access their members via #openweb projects. Founded on #4opens and moderated by an ethical code of conduct. https://campaign.openworlds.info/about/more we are currently building a ethical (BOT) server to post all the radical media groups into this instance so that they get out of the box distribution to the more than 1.5 million users.
 
 * A unfettered space for Activists and groups to communicate via #openweb projects. Founded on #4opens, motivated by the #PGA hallmarks and moderated by an ethical code of conduct. https://activism.openworlds.info/about/more
 
