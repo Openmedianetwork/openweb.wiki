@@ -1,31 +1,30 @@
-#OMN
+witchescauldron@openworlds.info
+What are your main sources of income? *
+We have grassroot grants from such orgnisations as lush, donations from events and will be crowed funding to support our ongoing #openweb projects
 
-What are your main sources of income?
-We have grassroot grants from such organizations as lush, donations from events and will be crowed funding to support our ongoing #openweb projects
+What is your process for dealing with complaints and mistakes? *
+We have clear TOS for our projects, look at the bootem of the page https://campaign.openworlds.info/about/more and https://activism.openworlds.info/about/more for examples. These are moderated by a globe crew of currently 7 people who make decisions by #4opens consensus https://github.com/Openmedianetwork/openweb/wiki/How-OMN-projects-are-run 
 
-What is your process for dealing with complaints and mistakes?
-We have clear TOS for our projects, look at the bootem of the page https://buff.ly/2GyhSNc and https://buff.ly/2GyhXR0 for examples. These are moderated by a globe crew of currently 7 people who make decisions by #4opens consensus https://buff.ly/2H9lE39 
-
-Do you know what the NUJ Code of Conduct is and are you wiling to uphold it?
-We have members of the NUJ working on all the projects and have read this document.
+Do you know what the NUJ Code of Conduct is and are you wiling to uphold it? *
+We have members of the NUJ working on all the projects and have read this document and uphold it.
 
 Can you include a link to your website? *
-We run meany media projects here is a page linking to them https://buff.ly/2qIKQ5w
+We run meany media projects here is a page linking to them https://github.com/Openmedianetwork/openweb/wiki/State-of-the-OMN-project-03-18
 
-Are you willing to support *** coordinated fundraising drives and other promotional activities the fund takes on?
+Are you willing to support Media Fund coordinated fundraising drives and other promotional activities the fund takes on?
 We do this already posting your content to all our many channels when something fits the appropriate feed.
 
-What can you offer to The **** in terms of reach and capabilities?
+What can you offer to The Media Fund in terms of reach and capabilities?
 We have had over 50 million video views over the last 15 years and a maybe the same/more webpage views so we have some reach, though with the rise of the #dotcons this is less than we had in the past. Its time to reboot the #openweb which we are actively doing.
 
-Can you briefly describe your organisation - what it does and how it does it? 
+Can you briefly describe your organisation - what it does and how it does it? *
 We build and support ethical #4opens #openweb media projects and hand them to the users/admins and supporters to run. 
 
-Finally, are there any other points you would like to make and take forward?
-We do need projects like #***, I actually set-one up to test the idea back in 2013 https://buff.ly/2HaF9bR lets reboot a healthy alt/radical/grassroots/outreach media. 
-We used to have a strong one in the huge globe https://buff.ly/2HapWr0 network and the groups such as https://buff.ly/2HaQ3yk and https://buff.ly/2qIKSdE
+Finally, are there any other points you would like to make and take forward to the AGM?
+We do need projects like #themediafund, I actually set-one up to test the idea back in 2013 http://fund.openworlds.info lets reboot a healthy alt/radical/grassroots/outreach media. 
+We used to have a strong one in the huge globle http://indymedia.org network and the groups such as http://www.undercurrents.org and https://en.wikipedia.org/wiki/SchNEWS
 
------------------------------
+
 
 Funding document writing for ****
 
